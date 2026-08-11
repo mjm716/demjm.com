@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+
+<html lang="en">
+	<head>
+
+		<!-- Title -->
+		<title>QMA Design Sample MJM</title>
+
+		<!-- Meta -->
+		<meta charset="utf-8">
+		<meta name="description" content="QMA Design Sample">
+		<meta name="author" content="MJM">
+
+		<!-- Mobile Meta -->
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+		<!-- Favicon (http://www.favicon-generator.org/) -->
+		<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+		<link rel="icon" href="favicon.ico" type="image/x-icon">
+
+		<!-- Google Analytics -->
+		<!-- Paste your Google Analytics code here (go to http://www.google.com/analytics/ for more information). -->
+
+		<!-- Google fonts (https://www.google.com/fonts) -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"> <!-- Body font -->
+		<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet"> <!-- Secondary/Alter font -->
+
+		<!-- Libs and Plugins CSS -->
+		<link rel="stylesheet" href="assets/vendor/normalize/normalize.min.css"> <!-- Normalize CSS (https://necolas.github.io/normalize.css/) -->
+		<link rel="stylesheet" href="assets/vendor/fontawesome/css/fontawesome-all.min.css"> <!-- Font Icons CSS (https://fontawesome.com) Free version! -->
+		<link rel="stylesheet" href="assets/vendor/swiper/css/swiper-bundle.min.css"> <!-- Swiper CSS (https://swiperjs.com/) -->
+		<link rel="stylesheet" href="assets/vendor/lightgallery/css/lightgallery.min.css"> <!-- lightGallery CSS (http://sachinchoolur.github.io/lightGallery) -->
+
+		<!-- Template master CSS -->
+		<link rel="stylesheet" href="assets/css/helper.css">
+		<link rel="stylesheet" href="assets/css/theme.css">
+
+	</head>
+
+	<!-- ===========
+	///// Body /////
+	================
+	* Use class "tt-boxed" to enable page boxed layout globally (affects all elements containing class "tt-wrap").
+	* Use class "tt-smooth-scroll" to enable page smooth scrolling.
+	* Use class "tt-transition" to enable page transitions.
+	* Use class "tt-magic-cursor" to enable magic cursor.
+	* Note: there may be classes that are specific to this page only!
+	-->
+	<body id="body" class="tt-transition tt-boxed tt-smooth-scroll tt-magic-cursor">
+
+
+		<!-- *************************************
+		*********** Begin body inner ************* 
+		************************************** -->
+		<main id="body-inner">
+
+
+			<!-- Begin page transition (do not remove!!!) 
+			=========================== -->
+			<div id="page-transition">
+				<div class="ptr-overlay"></div>
+				<div class="ptr-preloader">
+					<div class="ptr-prel-content">
+						<!-- Hint: You may need to change the img height and opacity to match your logo type. You can do this from the "theme.css" file (find: ".ptr-prel-image"). -->
+						<img src="assets/img/logo-launch.png" class="ptr-prel-image tt-logo-light" alt="Logo">
+					</div> <!-- /.ptr-prel-content -->
+				</div> <!-- /.ptr-preloader -->
+			</div>
+			<!-- End page transition -->
+
+			<!-- Begin magic cursor 
+			======================== -->
+			<div id="magic-cursor">
+				<div id="ball"></div>
+			</div>
+			<!-- End magic cursor -->
+
+
+			<!-- *****************************************
+			*********** Begin scroll container *********** 
+			****************************************** -->
+			<div id="scroll-container">
+				
+				<!-- ===================
+				///// Begin header /////
+				========================
+				* Use class "tt-header-fixed" to set header to fixed position.
+				-->
+				<header id="tt-header" class="tt-header-fixed">
+					<div class="tt-header-inner"> <!-- add/remove class "tt-wrap" to enable/disable element boxed layout (class "tt-boxed" is required in <body> tag!). Note: additionally you can use prepared helper class "max-width-*" to add custom width to "tt-wrap". Example: "max-width-1500" (class "tt-wrap" is still required!). More info about helper classes can be found in the file "helper.css". -->
+
+						<div class="tt-header-col">
+
+							<!-- Begin logo 
+							================ -->
+							<div class="tt-logo"> 
+								<a href="http://demjm.com/mjm/#Projects">
+									<!-- Hint: You may need to change the img height to match your logo type. You can do this from the "theme.css" file (find: ".tt-logo img"). -->
+									<img src="assets/img/logo-light.png" class="tt-logo-light magnetic-item" alt="Logo"> <!-- logo light -->
+									<img src="assets/img/logo-dark.png" class="tt-logo-dark magnetic-item" alt="Logo"> <!-- logo dark -->
+								</a>
+							</div>
+							<!-- End logo -->
+
+						</div> <!-- /.tt-header-col -->
+
+						<div class="tt-header-col">
+
+							
+
+							
+
+						</div> <!-- /.header-col -->
+					</div> <!-- /.header-inner -->
+				</header>
+				<!-- End header -->
+
+				
+				<!-- *************************************
+				*********** Begin content wrap *********** 
+				************************************** -->
+				<div id="content-wrap">
+
+
+					<!-- *************************************
+					*********** Begin page content *********** 
+					************************************** -->
+					<div id="page-content">
+						
+
+						<!-- ==================================================
+						///// Begin portfolio slider (full screen slider) /////
+						=======================================================
+						* NOTE: The Portfolio slider is a standalone element. Do not add other elements to this page!!!
+						* Use class "cursor-drag-mouse-down" to enable cursor drag style on mouse down ("data-simulate-touch" attribute must be enabled!).
+						* Available data attributes:
+								data-speed="900"......................(milliseconds)
+								data-autoplay="5000"..................(milliseconds. Note: disabled after user first interactions)
+								data-mousewheel="true"................(true/false)
+								data-keyboard="true"..................(true/false)
+								data-simulate-touch="true"............(true/false)
+								data-grab-cursor="true"...............(true/false)
+								data-pagination-type="fraction".......(bullets/fraction/progressbar)
+								data-parallax-mouse-move="true".......(true/false)
+						-->
+						<div class="tt-portfolio-slider cursor-drag-mouse-down" data-loop="true" data-speed="1000" data-mousewheel="true" data-keyboard="true" data-simulate-touch="true" data-grab-cursor="false" data-pagination-type="progressbar">
+							<!-- Begin swiper container -->
+							<div class="swiper">
+
+								<!-- Begin swiper wrapper (required) -->
+								<div class="swiper-wrapper">
+
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide" data-title="Creative Strategy<br/>& Design Systems" data-category="Client Focus > Queens NYC is the most culturally diverse place in the World. The Queens Museum of Art (QMA) is the principal cultural institution for this community.">
+					
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-6" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/" data-src="assets/img/portfolio/1600/QMA-0.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="QMA<br> Evolution" data-category="Identity: Digital, Print &amp; Signage">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-1.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-2.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-3.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="Curratorial &amp;<br/>Exhibitions" data-category="Design Systems">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-4.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="Postcards &amp;<br/>Mailers" data-category="Design Systems>Exhibitions">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-5.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="Guides &amp;<br/>Brochures" data-category="Design Systems>Exhibitions">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-6.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-url="single-project-8.html" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-7.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light"  data-title="First custom CMS<br/>&amp; modern Admin" data-category="Design System>WWW Transformation">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-8.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+
+									
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="QMAil: Multimedia<br/>Media Channel" data-category="Design System">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-9.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									<!-- End swiper slide -->
+									</div> 	
+										
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-12.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-13.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="A new channel for W<sup>3</sup>, Email, Print, Signage" data-category="Design System>QMAil">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-14.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-15.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="93 Monthly Issues<br/>Editorial, Design &amp; Coding" data-category="Creative Direction>QMAil">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-16.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-18.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-19.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="&ldquo;QMAil changed the dialog internally and with our community.&rdquo;" data-category="Creative Direction>QMAil">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-21.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-22.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+					
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-24.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="Quarterly Activities<br/>Mailer &amp; Poster" data-category="Creative Direction">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-25.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+		
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-27.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="&ldquo;Quarterlies were a significant and lasting piece of our creative identity.&rdquo;" data-category="Creative Direction>Quarterly">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-28.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-29.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-30.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+	
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-33.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-34.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="Special Events<br/>Passport Fridays" data-category="Creative Direction">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-35.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="Increased Multilingual<br/>Representation" data-category="Identity">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-36.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-37.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="Special<br/>Publications" data-category="Creative Direction">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-39.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-40.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-41.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="Multichannel<br/>Strategy &amp; Support" data-category="Branding>Publications">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-42.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="Exhibition Catalog (complete sample)" data-category="Creative Direction Deep Dive>Publications">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-43.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-44.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-45.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-46.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-47.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-48.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-49.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-50.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-51.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-52.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-53.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-54.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+											
+									<!-- Begin swiper slide 
+									======================== 
+									* Change data attributes (data-url="...", data-title="...", data-category="...") according to your needs.
+									* Use class "psi-image-is-light" if needed, it makes the elements dark and more visible if you use a very light image.
+									-->
+									<div class="swiper-slide psi-image-is-light" data-title="" data-category="Queens NYC is the most culturally diverse spot in the US. Over 130 languages can be heard there, as 47.2% of its population was born outside of the US and represent over 120 countries. d.E. is proud to have helped this World-class organization in their mission to serve this vibrant community.">
+										<!-- Use class "cover-opacity-*" to set an image overlay if needed. For example "cover-opacity-0". Note: It is individual and depends on the image you use. More info about helper classes in file "helper.css". -->
+										<div class="tt-portfolio-slider-item cover-opacity-0" data-swiper-parallax="50%">
+											<img class="tt-psi-image swiper-lazy" src="assets/img/low-qlt-thumb.jpg" data-src="assets/img/portfolio/1600/QMA-55.jpg" alt="Image">
+										</div> <!-- /.tt-portfolio-slider-item -->
+									</div> 
+									<!-- End swiper slide -->
+									
+									
+									
+									
+								</div>
+								<!-- End swiper wrapper -->
+
+							</div>
+							<!-- End swiper container -->
+							
+
+							<!-- Begin portfolio slider caption
+							==================================== 
+							* Use class "psc-center" to align caption.
+							* Use class "psc-stroke" to enable caption title stroke style.
+							* Note: Titles and URLs are loaded from "swiper-slide" data attributes. Do not change them here!!!
+							-->
+							<div class="tt-portfolio-slider-caption">
+								<div class="tt-ps-caption-inner">
+									<div class="tt-psc-elem tt-ps-caption-category"></div>
+									<h2 class="tt-psc-elem tt-ps-caption-title"></h2>
+								</div> <!-- /.tt-ps-caption-inner -->
+							</div>
+							<!-- End portfolio slider caption -->
+
+							<!-- Begin portfolio slider navigation 
+							======================================= -->
+							<div class="tt-portfolio-slider-navigation tt-swiper-nav">
+								<div class="tt-ps-nav-prev">
+									<div class="tt-ps-nav-arrow tt-ps-nav-arrow-prev magnetic-item"><i class="tt-arrow-left"></i></div>
+								</div>
+								<div class="tt-ps-nav-next">
+									<div class="tt-ps-nav-arrow tt-ps-nav-arrow-next magnetic-item"><i class="tt-arrow-right"></i></div>
+								</div>
+								<div class="tt-ps-nav-pagination"></div>
+							</div>
+							<!-- End portfolio slider navigation -->
+
+						</div>
+						<!-- End portfolio slider -->
+
+					</div>
+					<!-- End page content -->
+					
+
+					<!-- ======================
+					///// Begin tt-footer /////
+					=========================== -->
+					<footer id="tt-footer" class="footer-absolute">
+						<div class="tt-footer-inner">
+
+							<!-- Begin footer column 
+							========================= -->
+					
+							<!-- Begin footer column -->
+
+							<!-- Begin footer column 
+							========================= -->
+							<div class="footer-col tt-align-center-right">
+							
+							<!-- Begin footer column -->
+
+						</div> <!-- /.tt-section-inner -->
+					</footer>
+					<!-- End tt-footer -->
+
+
+				</div>
+				<!-- End content wrap -->
+
+			</div>
+			<!-- End scroll container -->
+
+
+		</main>
+		<!-- End body inner -->
+
+
+
+        
+
+		<!-- ====================
+		///// Scripts below /////
+		===================== -->
+
+		<!-- Core JS -->
+		<script src="assets/vendor/jquery/jquery.min.js"></script> <!-- jquery JS (https://jquery.com) -->
+
+		<!-- Libs and Plugins JS -->
+		<script src="assets/vendor/gsap/gsap.min.js"></script> <!-- GSAP JS (https://greensock.com/gsap/) -->
+		<script src="assets/vendor/gsap/ScrollToPlugin.min.js"></script> <!-- GSAP ScrollToPlugin JS (https://greensock.com/scrolltoplugin/) -->
+		<script src="assets/vendor/gsap/ScrollTrigger.min.js"></script> <!-- GSAP ScrollTrigger JS (https://greensock.com/scrolltrigger/) -->
+
+		<script src="assets/vendor/smooth-scrollbar.js"></script> <!-- Smooth Scrollbar JS (https://github.com/idiotWu/smooth-scrollbar/) -->
+		<script src="assets/vendor/swiper/js/swiper-bundle.min.js"></script> <!-- Swiper JS (https://swiperjs.com/) -->
+		<script src="assets/vendor/isotope/imagesloaded.pkgd.min.js"></script> <!-- imagesloaded JS (more info: https://imagesloaded.desandro.com/) -->
+		<script src="assets/vendor/isotope/isotope.pkgd.min.js"></script> <!-- Isotope JS (http://isotope.metafizzy.co) -->
+		<script src="assets/vendor/isotope/packery-mode.pkgd.min.js"></script> <!-- Isotope Packery Mode JS (https://isotope.metafizzy.co/layout-modes/packery.html) -->
+		<script src="assets/vendor/lightgallery/js/lightgallery-all.min.js"></script> <!-- lightGallery Plugins JS (http://sachinchoolur.github.io/lightGallery) -->
+		<script src="assets/vendor/jquery.mousewheel.min.js"></script> <!-- A jQuery plugin that adds cross browser mouse wheel support (https://github.com/jquery/jquery-mousewheel) -->
+
+		<!-- Template master JS -->
+		<script src="assets/js/theme.js"></script>
+
+
+
+	</body>
+
+</html>

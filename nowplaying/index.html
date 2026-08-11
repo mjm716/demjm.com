@@ -1,0 +1,329 @@
+<html><head>
+
+  <meta charset="UTF-8">
+  <style>
+body
+{
+    margin: 0;
+	height: 100%; 
+	overflow: hidden;
+}
+
+.infos
+{ 
+    margin-top: 0; 
+    text-align: center;
+}
+
+/* begin now playing track/artist icons */
+.google-hover {
+    width: auto;
+    height: 11vh; 
+    background-image: url('img/google.svg'); 
+	    background-size: cover; 
+    transition: background-image 0.25s ease-in-out; 
+}
+
+.google-hover:hover {
+    background-image: url('img/google_h.png');
+}
+.bc-hover {
+    width: auto;
+    height: 11vh; 
+    background-image: url('img/bandcamp.svg'); 
+	    background-size: cover; 
+    transition: background-image 0.25s ease-in-out; 
+}
+
+.bc-hover:hover {
+    background-image: url('img/bandcamp_h.png');
+}
+.lfm-hover {
+    width: auto;
+    height: 11vh; 
+    background-image: url('img/lastfm.svg'); 
+	    background-size: cover; 
+    transition: background-image 0.25s ease-in-out; 
+}
+
+.lfm-hover:hover {
+    background-image: url('img/lastfm_h.png');
+}
+.yt-hover {
+    width: auto;
+    height: 11vh; 
+    background-image: url('img/youtube.svg'); 
+	    background-size: cover; 
+    transition: background-image 0.25s ease-in-out;
+}
+
+.yt-hover:hover {
+    background-image: url('img/youtube_h.png');
+}
+.am-hover {
+    width: auto;
+    height: 11vh; 
+    background-image: url('img/allmusic.svg'); 
+	    background-size: cover; 
+    transition: background-image 0.25s ease-in-out; 
+}
+
+.am-hover:hover {
+    background-image: url('img/allmusic_h.png');
+}
+.discogs-hover {
+    width: auto;
+    height: 11vh; 
+    background-image: url('img/discogs.svg'); 
+	    background-size: cover; 
+    transition: background-image 0.25s ease-in-out; 
+	filter: invert(1);
+}
+
+.discogs-hover:hover {
+    background-image: url('img/discogs_h.png');
+}
+
+/* end now playing track/artist icons */
+
+/* background cover image and animation */
+		.bg-cover,
+		.filter {
+			position: absolute;
+			left: -10%;
+			top: -10%;
+			width: 120%;
+			height: 120%;
+			z-index: -5;
+			object-fit: fill;
+
+			/* Filter parameters, can be used superimposed
+			blur radius: blur(1px);
+			brightness: brightness(60%);
+			Contrast: contrast(40%);
+			shadow: drop-shadow(4px 4px 10px blue);
+			Grayscale: grayscale(30%);
+			Hue hue-rotate(120deg);
+			flip: invert(70%);
+			transparency: opacity(20%);
+			dark brown: sepia(90%);
+			saturation: saturate(80%);
+			*/
+		}
+
+
+
+
+/* background rectangles for now playing text and text labels below the fold */
+.neon {
+--blur: 2vh;
+ --dist: 2vh;
+background-color: rgba(0,0,0, 0.6);
+/* filter: drop-shadow(3px 3px 1px grey); */	
+color: white;
+ padding: 2px 6px; 
+ border-radius: 3px;
+/*  padding: calc(var(--dist) * 2); */
+ font-family: 'Big Shoulders Stencil Text';
+ font-weight: 400;
+/* animation: 10s slideShadow infinite ease-out; */
+}
+ 
+/* @keyframes slideShadow {
+  100%,
+  0%    { text-shadow: var(--dist) calc(var(--dist) * -1) var(--blur) magenta, 0px calc(var(--dist) * -1) var(--blur) cyan, calc(var(--dist) * -1) calc(var(--dist) * -1) var(--blur) yellow }
+  12.5% { text-shadow: var(--dist) 0px var(--blur) magenta, var(--dist) calc(var(--dist) * -1) var(--blur) cyan, 0px calc(var(--dist) * -1) var(--blur) yellow }
+  25%   { text-shadow: var(--dist) var(--dist) var(--blur) magenta, var(--dist) 0px var(--blur) cyan, var(--dist) calc(var(--dist) * -1) var(--blur) yellow }
+  37.5% { text-shadow: 0px var(--dist) var(--blur) magenta, var(--dist) var(--dist) var(--blur) cyan, var(--dist) 0px var(--blur) yellow }
+  50%   { text-shadow: calc(var(--dist) * -1) var(--dist) var(--blur) magenta, 0px var(--dist) var(--blur) cyan, var(--dist) var(--dist) var(--blur) yellow }
+  62.7% { text-shadow: calc(var(--dist) * -1) 0px var(--blur) magenta, calc(var(--dist) * -1) var(--dist) var(--blur) cyan, 0px var(--dist) var(--blur) yellow }
+  75%   { text-shadow: calc(var(--dist) * -1) calc(var(--dist) * -1) var(--blur) magenta, calc(var(--dist) * -1) 0px var(--blur) cyan, calc(var(--dist) * -1) var(--dist) var(--blur) yellow }
+  87.5% { text-shadow: 0px calc(var(--dist) * -1) var(--blur) magenta, calc(var(--dist) * -1) calc(var(--dist) * -1) var(--blur) cyan, calc(var(--dist) * -1) 0px var(--blur) yellow }
+} */
+
+/* bio+review labels below the fold */
+.label {
+background-color: rgba(0, 0, 0, 0.8);
+color: rgba(0, 0, 0, 1);
+font-size: 1em;
+font-family: 'Big Shoulders Stencil Text';
+font-weight: 400;
+opacity: 0.95;
+filter: invert(1);
+}
+
+/* bio+review text data below the fold */
+.data {
+color: rgba(0, 0, 0, 0.9);
+background-color: rgba(0, 0, 0, 0.8); 
+opacity: 0.95;
+ font-family: Roboto Slab;
+    font-size: .7em;
+}
+	
+
+
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Text:wght@100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@200&amp;display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+
+<div class="infos">
+
+<!-- kaleidoscope -->
+<div id="bgCover"><img id="CoverBk" class="bg-cover" src="img/cover.jpg"></div>
+<div id="canvas-container" style="width: 100%; height: 100%; position: absolute; z-index: -1; filter: saturate(300%); "><canvas width="1500" height="1500" style="position: absolute; margin-left: -750px; margin-top: -750px; left: 61%; top: 48%;"></canvas></div> 
+
+
+<!-- begin main now playing -->
+<div style="display: flex; justify-content: space-between; align-items: top;">
+	<!-- album cover (FB prefs>front) --> <div style="width:27%;"><img id="CoverBg" style="width:100%; margin: 5px; border: 1px solid black; box-shadow: 0 0 10px #000, 0 0 30px #000, 0 0 60px #000;" src="img/cover.jpg"></div>
+
+	<div style="width:66%; height: 94vh; display: grid; place-items: center;"> 
+	<div style="margin: 10px;">
+	<!-- artist -->   <span id="TrackArtist" class="neon" style="font-weight:600; font-size:15vh; ">La Luz</span><br>
+	<!-- title -->   <span id="TrackTitle" class="neon" style="font-weight:200; font-size:14vh;">Reaching Up To The Sun</span><br>
+	<!-- album/date --><span style="display:block; white-space: nowrap;  font-size:11vh; font-weight:400; margin: 4px;"><span id="AlbumShort" class="label" style="filter: invert(1); margin: 4px;">News of the Universe 2024</span></span>
+	<!-- specs, added, last played -->		<span style="display:block; white-space: nowrap; color: rgba(255,255, 255, 0.5); font-size: 7vh; font-family: 'Big Shoulders Stencil Text'; font-weight:500; margin:3px;"><span id="TrackCodec" style="background-color: rgba(255, 255, 255, 0.5);">🎵Ebm 🗜️328k </span><span id="TrackAdded" style="background-color: rgba(255, 255, 255, 0.5);"> 📥2024-08</span></span>
+	<!-- time / total -->	<span id="TrackTime" class="neon" style="font-family: 'Big Shoulders Stencil Text'; font-weight:500; font-size: 9vh; color: rgba(255, 255, 255, 0.8); padding: 2px 4px;">0:28/0:53</span></div>
+	</div>
+     
+
+	<!-- internet sources for now playing track/artist, see CSS for icons -->
+	<div style="width:6%; margin: 4px; display: grid; place-items: center;">
+	<a href="https://www.google.com/search?q=" onclick="window.open(this.href+linkartist+' '+linkalbum, '_blank');return false;"><img class="google-hover" src="img/x.png"></a>
+	<a href="https://bandcamp.com/search?q=" onclick="window.open(this.href+linkartist, '_blank');return false;"><img class="bc-hover" src="img/x.png"></a>
+	<a href="http://www.last.fm/music/" onclick="window.open(this.href+linkartist+'/ /'+linktitle, '_blank');return false;"><img class="lfm-hover" src="img/x.png"></a>
+	<a href="http://www.youtube.com/results?search_query=" onclick="window.open(this.href+linkartist+'/ /'+linktitle, '_blank');return false;"><img class="yt-hover" src="img/x.png"></a>
+	<a href="http://www.allmusic.com/search/artists/" onclick="window.open(this.href+linkartist, '_blank');return false;"><img class="am-hover" src="img/x.png"></a>
+	<a href="http://www.discogs.com/search?q=" onclick="window.open(this.href+linkartist+' '+linkalbum, '_blank');return false;"><img class="discogs-hover" src="img/x.png"></a>
+	</div>	
+</div>
+<!-- end main now playing -->
+
+
+</div>
+		<script type="text/javascript">
+
+	kaleidoscope();		
+
+			
+function kaleidoscope()
+{
+var doc = document,
+    win = window,
+    container = doc.getElementById('canvas-container');
+
+var ww = win.innerWidth,
+    wh = win.innerHeight;
+
+var c = doc.createElement('canvas'),
+    ctx = c.getContext('2d');
+
+var half_PI = Math.PI / 2,
+    two_PI = Math.PI * 2,
+    ease = 0.01;
+
+var k = {
+    offsetRotation: 0,
+    offsetScale: 0.8,
+    offsetX: 0,
+    offsetY: 0,
+    radius: 750,
+    slices: 16,
+    zoom: .5
+};
+
+container.appendChild(c);
+c.width = k.radius * 2;
+c.height = k.radius * 2;
+
+		
+var img = new Image();
+img.src = "img/cover.jpg";
+
+
+// Wait for the image to load before creating the pattern and drawing
+img.onload = function() {
+    img.width *= 0.25; // Scale down image for reduced memory usage
+    img.height *= 0.25;
+    var fill = ctx.createPattern(img, 'repeat');
+    draw(fill);
+    update();
+	
+};
+
+function draw(fill) {
+    ctx.clearRect(0, 0, c.width, c.height);  // Clear previous frames
+    ctx.fillStyle = fill;
+    
+    var scale = k.zoom * (k.radius / Math.min(img.width, img.height));
+    var step = two_PI / k.slices;
+    var cx = img.width / 2;
+
+    for (var i = 0; i <= k.slices; i++) {
+        ctx.save();
+        ctx.translate(k.radius, k.radius);
+        ctx.rotate(i * step);
+        ctx.beginPath();
+        ctx.moveTo(-0.5, -0.5);
+        ctx.arc(0, 0, k.radius, step * -0.51, step * 0.51);
+        ctx.rotate(half_PI);
+        ctx.scale(scale, scale);
+        ctx.scale([-1, 1][i % 2], 1);
+        ctx.translate(k.offsetX - cx, k.offsetY);
+        ctx.rotate(k.offsetRotation);
+        ctx.scale(k.offsetScale, k.offsetScale); 
+        ctx.fill();
+        ctx.restore();
+    }
+}
+
+var tx = k.offsetX;
+var ty = k.offsetY;
+var tr = k.offsetRotation;
+
+ win.addEventListener('mousemove', mousemove, false);
+function mousemove(e) {
+    var dx = e.pageX / ww,
+        dy = e.pageY / wh,
+        hx = dx - 0.1,
+        hy = dy - 0.1;
+    tx = hx * k.radius * -0.8;
+    ty = hy * k.radius * 0.8;
+}
+
+// Set the canvas position relative to the container
+c.style.position = 'absolute';
+c.style.marginLeft = -k.radius + 'px';
+c.style.marginTop = -k.radius + 'px';
+c.style.left = '61%';
+c.style.top = '48%';
+
+let animationFrameId;
+
+function update() {
+    tr -= 0.002;
+    k.offsetX += (tx - k.offsetX) * ease;
+    k.offsetY += (ty - k.offsetY) * ease;
+    k.offsetRotation += (tr - k.offsetRotation) * ease;
+    draw(ctx.fillStyle); // Pass the pattern to draw
+    
+//	setTimeout(() => requestAnimationFrame(update), 25); // Approx 30 FPS
+    // requestAnimationFrame(update);
+	 animationFrameId = requestAnimationFrame(update);
+}
+
+//end kaleidoscope
+}
+
+
+
+
+	</script>
+
+
+</body></html>

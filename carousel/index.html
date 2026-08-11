@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en" style="--perspective: 7750px;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        html,
+        body {
+            height: 100%;
+            /* for touch screen */
+            touch-action: none;
+        }
+
+        body {
+            overflow: hidden;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            background: #111;
+            -webkit-perspective: var(--perspective);
+            perspective: var(--perspective);
+            -webkit-transform-style: preserve-3d;
+            transform-style: preserve-3d;
+        }
+
+        #drag-container, #spin-container {
+            position: relative;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            margin: auto;
+            -webkit-transform-style: preserve-3d;
+            transform-style: preserve-3d;
+            -webkit-transform: rotateX(-10deg);
+            transform: rotateX(-10deg);
+        }
+
+        #drag-container img, #drag-container video {
+            -webkit-transform-style: preserve-3d;
+            transform-style: preserve-3d;
+            filter: contrast(120%) saturate(150%) brightness(100%);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            line-height: 200px;
+            font-size: 50px;
+            text-align: center;
+            -webkit-box-shadow: 0 0 8px #fff;
+            box-shadow: 0 0 8px #fff;
+            -webkit-box-reflect: below 10px linear-gradient(transparent, transparent, #0005);
+        }
+
+        #drag-container img:hover, #drag-container video:hover {
+            -webkit-box-shadow: 0 0 15px #fffd;
+            box-shadow: 0 0 15px #fffd;
+            -webkit-box-reflect: below 10px linear-gradient(transparent, transparent, #0007);
+        }
+
+        #drag-container p {
+            background-color: rgba(0, 0, 0, 0.3);
+            color: rgba(0, 0, 0, 1);
+            font-size: 18em;
+            font-family: 'Big Shoulders Stencil Text';
+            font-weight: 400;
+            filter: invert(1);
+            width: 1200px;
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            -webkit-transform: translate(-50%,-50%) rotateX(90deg);
+            transform: translate(-50%,-50%) rotateX(90deg);
+        }
+
+        #ground {
+            width: 800px;
+            height: 800px;
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            -webkit-transform: translate(-50%,-50%) rotateX(90deg);
+            transform: translate(-50%,-50%) rotateX(90deg);
+            background: -webkit-radial-gradient(center center, farthest-side , #9993, transparent);
+        }
+
+        #music-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        @-webkit-keyframes spin {
+            from {
+                -webkit-transform: rotateY(0deg);
+                transform: rotateY(0deg);
+            }
+            to {
+                -webkit-transform: rotateY(360deg);
+                transform: rotateY(360deg);
+            }
+        }
+
+        @keyframes spin {
+            from {
+                -webkit-transform: rotateY(0deg);
+                transform: rotateY(0deg);
+            }
+            to {
+                -webkit-transform: rotateY(360deg);
+                transform: rotateY(360deg);
+            }
+        }
+
+        @-webkit-keyframes spinRevert {
+            from {
+                -webkit-transform: rotateY(360deg);
+                transform: rotateY(360deg);
+            }
+            to {
+                -webkit-transform: rotateY(0deg);
+                transform: rotateY(0deg);
+            }
+        }
+
+        @keyframes spinRevert {
+            from {
+                -webkit-transform: rotateY(360deg);
+                transform: rotateY(360deg);
+            }
+            to {
+                -webkit-transform: rotateY(0deg);
+                transform: rotateY(0deg);
+            }
+        }
+
+        /* Tooltip styles */
+        #tooltip {
+		            font-size: 1.2em;
+            font-family: 'Big Shoulders Stencil Text';
+            background-color: rgba(0, 0, 0, .6);
+            font-weight: 400;
+            position: fixed; /* Change to fixed positioning */
+            color: #fff;
+            padding: 5px 10px;
+            border-radius: 5px;
+            display: none;
+            pointer-events: none;
+			top: 1%;
+            z-index: 100; /* Ensure it's above all other elements */
+
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Text:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="drag-container" style="transform: rotateX(0deg) rotateY(-129.8deg);">
+    <div id="spin-container" style="width: 384px; height: 384px; animation: 130s linear 0s infinite normal none running spinRevert;">
+        <p id="now-playing" style="display: block; ">Mike's Top 50 of 2024! (A-Z)</p>
+        <img src="img/1.jpg" alt="Atomic Vulture_Pilgrims of the Sun">
+        <img src="img/2.jpg" alt="Ava Mendoza_The Circular Train">
+        <img src="img/3.jpg" alt="Bernie Worrell_Wave from the WOOniverse">
+        <img src="img/4.jpg" alt="Geordie Greep (Black Midi)_The New Sound">
+        <img src="img/5.jpg" alt="Coded Marking_Coded Marking">
+        <img src="img/6.jpg" alt="Cowtown_Fear of...">
+        <img src="img/7.jpg" alt="Dirty Three_Love Changes Everything">
+        <img src="img/8.jpg" alt="Dummy_Free Energy">
+        <img src="img/9.jpg" alt="English Teacher_This Could Be Texas">
+        <img src="img/10.jpg" alt="Fake Fruit_Mucho Mistrust">
+        <img src="img/11.jpg" alt="Gabriella Ghermandi & Atse Tewodros Project_Maqeda">
+        <img src="img/12.jpg" alt="Goat_Goat">
+        <img src="img/13.jpg" alt="Goat Girl_Below the Waste">
+        <img src="img/14.jpg" alt="Gustaf_Package Pt.2">
+        <img src="img/15.jpg" alt="Haitus Kaiyote_Love Heart Cheat Code">
+        <img src="img/16.jpg" alt="The Jesus and Mary Chain_Glasgow Eyes">
+        <img src="img/17.jpg" alt="John Zorn_Her Melodius Lay">
+        <img src="img/18.jpg" alt="Juniore_Trois, Deux, Un">
+        <img src="img/19.jpg" alt="Kit Sebastian_New Internationale">
+        <img src="img/20.jpg" alt="La Luz_News of the Universe">
+        <img src="img/21.jpg" alt="Lady Blackbird_Slang Spirituals">
+        <img src="img/22.jpg" alt="The Last Poets_Africanism">
+        <img src="img/23.jpg" alt="Lee Scratch Perry & Youth_Spaceship to Mars">
+        <img src="img/24.jpg" alt="Les Breastfeeders_La Ville Engloutie">
+        <img src="img/25.jpg" alt="Magic Shoppe_Down the Wych Elm">
+        <img src="img/26.jpg" alt="Mandy (Melkbelly)_Lawn Girl">
+        <img src="img/27.jpg" alt="Metz_Up on Gravity Hill">
+        <img src="img/28.jpg" alt="Motorists_Touched by the Stuff">
+        <img src="img/29.jpg" alt="Nia Archives_Silence Is Loud">
+        <img src="img/30.jpg" alt="Nice Biscuit_SOS">
+        <img src="img/31.jpg" alt="Nilüfer Yanya_Method Actor">
+        <img src="img/32.jpg" alt="Omni_Souvenir">
+        <img src="img/33.jpg" alt="Orchestre Tout Puissant Marcel Duchamp_Ventre Unique">
+        <img src="img/34.jpg" alt="Pearl & The Oysters_Planet Pearl">
+        <img src="img/35.jpg" alt="Pissed Jeans_Half Divorced">
+        <img src="img/36.jpg" alt="PyPy_Sacred Times">
+        <img src="img/37.jpg" alt="Rosalie Cunningham_To Shoot Another Day">
+        <img src="img/38.jpg" alt="Sacri Monti_Retrieval">
+        <img src="img/39.jpg" alt="The Scaners_The Scaners III">
+        <img src="img/40.jpg" alt="Shadow Show_Fantasy Now!">
+        <img src="img/41.jpg" alt="Shigeto_Cherry Blossom Baby">
+        <img src="img/42.jpg" alt="Kim Gordon (Sonic Youth)_The Collective">
+        <img src="img/43.jpg" alt="Sun Atlas_Return to the Spirit">
+        <img src="img/44.jpg" alt="The THE_Ensoulment">
+        <img src="img/45.jpg" alt="Thee Alcoholics_Feedback">
+        <img src="img/46.jpg" alt="(Thee) Osees_Sorcs 80">
+        <img src="img/47.jpg" alt="Tigran Hamasyan_The Bird of a Thousand Voices">
+        <img src="img/48.jpg" alt="Underworld_Strawberry Hotel">
+        <img src="img/49.jpg" alt="The Wolfgang Press_A 2nd Shape">
+        <img src="img/50.jpg" alt="Yard Act_Where's My Utopia?">
+    </div>
+    <div id="ground" style="transform: rotateX(-5.4deg); width: 5769.05px; height: 5769.05px;"></div>
+</div>
+
+<!-- Tooltip element -->
+<div id="tooltip"></div>
+
+<script type="text/javascript">
+    initializeGalleryAnimation();
+
+    function initializeGalleryAnimation() {
+        var autoRotate = true; // auto rotate or not
+        var rotateSpeed = -150; // unit: seconds/360 degrees
+
+        // ===================== start =======================
+        setTimeout(init, 100);
+
+        var odrag = document.getElementById("drag-container");
+        var ospin = document.getElementById("spin-container");
+        var aImg = ospin.getElementsByTagName("img");
+        var aVid = ospin.getElementsByTagName("video");
+        var aEle = [...aImg, ...aVid];
+
+        // Calculate the radius based on the number of images
+        const numImages = aEle.length; // Number of images
+        const windowHeight = window.innerHeight;
+        const spacing = 10; // spacing between images
+        const imgHeight = windowHeight * 0.7; // ~75% of window height
+        const imgWidth = imgHeight; // Maintain aspect ratio
+        const totalLength = numImages * (imgWidth + spacing);
+        let radius = totalLength / (2 * Math.PI);
+
+        // Adjust the perspective value based on the number of images
+        const perspective = 2000 + (numImages * 250); // Example formula to adjust perspective
+        document.documentElement.style.setProperty('--perspective', perspective + 'px');
+
+        console.log('Calculated radius:', radius);
+        console.log('Calculated perspective:', perspective);
+
+        // Adjust the ground tilt based on the number of images
+        const groundTilt = -10 + (numImages * 0.2); // Adjust this multiplier to change how tilt behaves
+        odrag.style.transform = `rotateX(${groundTilt}deg)`; // Apply tilt to the drag container
+        document.getElementById("ground").style.transform = `rotateX(${groundTilt}deg)`; // Apply tilt to the ground
+
+        // Size of images
+        ospin.style.width = imgWidth + "px";
+        ospin.style.height = imgHeight + "px";
+
+        // Size of ground - depend on radius
+        var ground = document.getElementById("ground");
+        ground.style.width = radius * 4 + "px";
+        ground.style.height = radius * 4 + "px";
+
+        function init(delayTime) {
+            for (var i = 0; i < aEle.length; i++) {
+                aEle[i].style.transform =
+                    "rotateY(" +
+                    i * (360 / aEle.length) +
+                    "deg) translateZ(" +
+                    radius +
+                    "px)";
+                aEle[i].style.transition = "transform 1s";
+                aEle[i].style.transitionDelay =
+                    delayTime || (aEle.length - i) / 4 + "s";
+            }
+        }
+
+        function applyTranform(obj) {
+            // Constrain the angle of camera (between 0 and 180)
+            if (tY > 180) tY = 180;
+            if (tY < 0) tY = 0;
+
+            // Apply the angle
+            obj.style.transform = `rotateX(${-tY}deg) rotateY(${tX}deg)`;
+        }
+
+        function playSpin(yes) {
+            ospin.style.animationPlayState = yes ? "running" : "paused";
+        }
+
+        var sX,
+            sY,
+            nX,
+            nY,
+            desX = 0,
+            desY = 0,
+            tX = 0,
+            tY = 10;
+
+        // auto spin
+        if (autoRotate) {
+            var animationName = rotateSpeed > 0 ? "spin" : "spinRevert";
+            ospin.style.animation = `${animationName} ${Math.abs(
+                rotateSpeed
+            )}s infinite linear`;
+        }
+
+        // setup events
+        document.onpointerdown = function(e) {
+            clearInterval(odrag.timer);
+            e = e || window.event;
+            var sX = e.clientX,
+                sY = e.clientY;
+
+            this.onpointermove = function(e) {
+                e = e || window.event;
+                var nX = e.clientX,
+                    nY = e.clientY;
+                desX = nX - sX;
+                desY = nY - sY;
+                tX += desX * 0.1;
+                tY += desY * 0.1;
+                applyTranform(odrag);
+                sX = nX;
+                sY = nY;
+            };
+
+            this.onpointerup = function(e) {
+                odrag.timer = setInterval(function() {
+                    desX *= 0.95;
+                    desY *= 0.95;
+                    tX += desX * 0.1;
+                    tY += desY * 0.1;
+                    applyTranform(odrag);
+                    playSpin(false);
+                    if (Math.abs(desX) < 0.5 && Math.abs(desY) < 0.5) {
+                        clearInterval(odrag.timer);
+                        playSpin(true);
+                    }
+                }, 17);
+                this.onpointermove = this.onpointerup = null;
+            };
+
+            return false;
+        };
+
+        document.onmousewheel = function(e) {
+            e = e || window.event;
+            var d = e.wheelDelta / 20 || -e.detail;
+            radius += d;
+            init(1);
+        }
+
+        // Tooltip functionality
+        var tooltip = document.getElementById('tooltip');
+
+        aEle.forEach(function(elem) {
+            elem.addEventListener('mouseover', function(event) {
+                var altText = elem.getAttribute('alt');
+                if (altText) {
+                    tooltip.textContent = altText;
+                    tooltip.style.display = 'block';
+                    tooltip.style.left = (event.pageX - 100) + 'px';
+              //      tooltip.style.top = 100 + 'px';
+                }
+            });
+
+            elem.addEventListener('mouseout', function() {
+                tooltip.style.display = 'none';
+            });
+
+            elem.addEventListener('mousemove', function(event) {
+                tooltip.style.left = (event.pageX - 100) + 'px';
+             //   tooltip.style.top = event.pageY + 'px';
+            });
+        });
+    }
+</script>
+</body>
+</html>
