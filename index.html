@@ -2,25 +2,29 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, user-scalable=0">
-    <meta name="description" content="MJM Portfolio HTML Template">
-    <meta name="author" content="mjm">
-
-    <title>Who Is MJM?</title>
-
-    <!-- CSS -->
-    <link href="css/bootstrap.min.css" rel="stylesheet" media="print" onload="this.media='all'">
-    <link href="css/owl.carousel.min.css" rel="stylesheet">
-    <link href="css/owl.theme.default.min.css" rel="stylesheet">
-    <link href="css/animate.min.css" rel="stylesheet" media="print" onload="this.media='all'">
-    <link href="css/jquery.pagepiling.css" rel="stylesheet">
-    <link href="css/jquery.fancybox.min.css" rel="stylesheet">
-    <link href="css/LineIcons.css" rel="stylesheet">
-
-    <!-- Main CSS -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Mike Murphy – Design Evolution. UX Lead, Creative Direction & Service Design.">
+    <meta name="author" content="MJM">
+    <title>Who Is MJM? – Design Evolution</title>
+  
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+    <!-- Critical CSS first -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="css/style2.css" rel="stylesheet">
-
-
+  
+    <!-- Non-critical CSS (async pattern) -->
+    <link href="css/owl.carousel.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="css/owl.theme.default.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="css/animate.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="css/jquery.pagepiling.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="css/jquery.fancybox.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="css/LineIcons.css" rel="stylesheet" media="print" onload="this.media='all'">
+  
+    <!-- Fonts (display=swap already good) -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Slab:wght@200&display=swap" rel="stylesheet">
     <!-- Favicons -->
     <link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicons/favicon-32x32.png">
@@ -33,9 +37,7 @@
     <meta name="theme-color" content="#ffffff">
 
   </head>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@200&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-	 
+
   <body class="body-copyright-light">
   
 <!-- photo overlay  
@@ -1186,15 +1188,15 @@ My approach centers around a rigorous and iterative Design Thinking process: dee
 	
 
 			  
-       
-	
-    <script src="js/jquery-1.12.4.min.js"></script>
-    <script>window.jQuery || document.write('<script src="js/jquery.min.js"><\/script>')</script>
-    <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/jquery.pagepiling.min.js"></script>
-    <script src="js/jquery.fancybox.min.js"></script>
-    <script src="js/jquery.validate.min.js"></script>
-    <script src="js/script.js"></script>
+<!-- jQuery 3.7 (still needed by pagePiling / Owl / Validate / Fancybox) -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+<!-- or keep local: js/jquery.min.js after you replace the 1.12.4 file -->
+
+<script src="js/bootstrap.bundle.min.js" defer></script>
+<script src="js/owl.carousel.min.js" defer></script>
+<script src="js/jquery.pagepiling.min.js" defer></script>
+<script src="js/jquery.fancybox.min.js" defer></script>
+<script src="js/jquery.validate.min.js" defer></script>
+<script src="js/script.js" defer></script>
   </body>
 </html>
