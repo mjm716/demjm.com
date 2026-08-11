@@ -1,0 +1,14 @@
+{
+  "name": "demjm.com",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Design Evolution portfolio – optimized static site",
+  "scripts": {
+    "build": "node build.mjs",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "fs-extra": "^11.2.0"
+  }
+}

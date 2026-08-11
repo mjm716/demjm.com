@@ -2,24 +2,29 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, user-scalable=0">
-    <meta name="description" content="MJM Portfolio HTML Template">
-    <meta name="author" content="mjm">
-
-    <title>Who Is MJM?</title>
-
-    <!-- CSS -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Mike Murphy – Design Evolution. UX Lead, Creative Direction & Service Design.">
+    <meta name="author" content="MJM">
+    <title>Who Is MJM? – Design Evolution</title>
+  
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+    <!-- Critical CSS first -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/owl.carousel.min.css" rel="stylesheet">
-    <link href="css/owl.theme.default.min.css" rel="stylesheet">
-    <link href="css/animate.min.css" rel="stylesheet">
-    <link href="css/jquery.pagepiling.css" rel="stylesheet">
-    <link href="css/jquery.fancybox.min.css" rel="stylesheet">
-    <link href="css/LineIcons.css" rel="stylesheet">
-
-    <!-- Main CSS -->
-    <link href="css/style.css" rel="stylesheet">
-
+    <link href="css/style2.css" rel="stylesheet">
+  
+    <!-- Non-critical CSS (async pattern) -->
+    <link href="css/owl.carousel.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="css/owl.theme.default.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="css/animate.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="css/jquery.pagepiling.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="css/jquery.fancybox.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="css/LineIcons.css" rel="stylesheet" media="print" onload="this.media='all'">
+  
+    <!-- Fonts (display=swap already good) -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Slab:wght@200&display=swap" rel="stylesheet">
     <!-- Favicons -->
     <link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicons/favicon-32x32.png">
@@ -32,8 +37,7 @@
     <meta name="theme-color" content="#ffffff">
 
   </head>
-  
-		
+
   <body class="body-copyright-light">
   
 <!-- photo overlay  
@@ -76,7 +80,7 @@
           <div class="header-content d-none d-md-block">
             <div class="row">
               <div class="col-md-3">
-                <div class="header-tagline">service management<br /> UX_UI_CD</div>
+                <div class="header-tagline">creative strategy<br /> UX_UI_CD</div>
               </div>
               <div class="col-md-9">
                 <div class="header-contacts">
@@ -100,7 +104,7 @@
 
           <nav class="menu-main" id="accordion">
             <ul id="menuMain">
-                <li data-menuanchor="Intro" class="active"><a href="#Intro">Intro</a></li>
+             <!--     <li data-menuanchor="Intro" class="active"><a href="#Intro">Intro</a></li> -->
                 <li data-menuanchor="Services"><a href="#Services">Skillset</a></li>
                 <li data-menuanchor="Projects"><a href="#Projects">Projects</a></li>
                 <li data-menuanchor="Clients"><a href="#Clients">Partners</a></li>
@@ -115,7 +119,7 @@
             <!--    <li><a href="#"><i class="lni lni-behance-original"></i></a></li>
                 <li><a href="#"><i class="lni lni-instagram-original"></i></a></li> -->
               </ul>
-            <div class="menu-copyright">&copy; MJM 2024<br /> All Rights Reserved</div>
+            <div class="menu-copyright">&copy; MJM 2025<br /> All Rights Reserved</div>
           </div>
         </div>
       </header>
@@ -123,7 +127,7 @@
 
       <div id="content" class="content">
         <div class="homepage-personal a-pagepiling">
-          <div class="section pp-scrollable slide-personal-intro">
+       <!--   <div class="section pp-scrollable slide-personal-intro">
             <div class="slide-container">
               <div class="slide-bg">
                 <div class="slide-photo circle-golden slide-intro-circle1 transformLeft"></div>
@@ -158,7 +162,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
                 </div>
               </div>
             </div>
-          </div>
+          </div> -->
 
           <div class="section pp-scrollable slide-dark-footer slide-personal-services" style=" background-color:#adeb00;">
             <div class="slide-container">
@@ -167,15 +171,15 @@ I’m intellectually curious, continually applying design thinking to life’s c
                 <div class="slide-photo circle-brown slide-services-circle1 transformRight"></div>
               </div>
               <div class="container">
-                <div class="slide-num">2</div>
+                <div class="slide-num">1</div>
                 <div class="row" style="margin-bottom:-40px;">
                   <div class="col-md-4">
                     <div class="animate-element delay5 fadeInDown">
-                     <h2 class="slide-title slide-title-personal-services slide-title-lg">30+</h2>
+                     <h2 class="slide-title slide-title-personal-services slide-title-lg">Mike Murphy</h2>
                      
                       
                   
-                        <div class="slide-title-sub slide-title-sub-sm" style="color: rgb(185, 158, 100);">YEARS EXPERIENCE</div>
+                        <div class="slide-title-sub slide-title-sub-sm" style="color: rgb(185, 158, 100); margin-bottom: 0;">design evolution</div>
                
                     </div>
                   </div>
@@ -186,107 +190,91 @@ I’m intellectually curious, continually applying design thinking to life’s c
 
                 <div class="row animate-element delay5 fadeInUp" >
                   <div class="col-md-4 d-none d-md-block" >
-                   <span style="background-color: #b99e64; color: #fff; font-size:10px;">Do you remember what you were doing online 20 years ago?<br/>I was already crafting digital wonder for more than a decade...<br/><a href="2003/index.html" target="_blank" style="color: red; zoom:140%;">FLASHBACK!</a></span>
-                    <div class="slide-descr slide-descr-personal-services font-italic">
-                      With deSIGN EVOLution, I've delivered over 350+ projects across diverse channels, platforms, devices & many cultures.<br/>I've also successfully led within leading global enterprises & agencies.<!--<a href="#Contact" class="text-primary text-underline">I’m ready to help!</a>-->
+                   
+                    <div class="slide-descr-personal-services" style="font-size: .85rem; margin-bottom: 20px; font-color: black; margin-right: 0;"><div style="margin-top: -180px; display: grid;  place-items: center;"><img src="img/delogo3d.png" /></div><br/>
+                      I founded deSIGN EVOLution, a digital services agency.<br/>With it, I have contributed to over 400 projects across diverse channels, platforms, devices & many cultures.<br/>I've also held leadership roles within global enterprises & agencies.<br/><br/><i>Here are some of my hands-on contributions; not included is work under NDA or produced managing larger teams</i><!--<a href="#Contact" class="text-primary text-underline">I’m ready to help!</a>-->
+					  
                     </div>
+				
                   </div>
                   <div class="col-md-8">
                     <div class="service-list row">
                        <div class="col-md-6">
                         <div class="service-item">
                           <div class="service-item-title slide-title-sub">UX &amp; Creative</div>
-                          <div class="service-item-descr slide-descr">Motivated by the latest methods &amp; tools to drive creative & technical innovations</div>
+                          <div class="service-item-descr slide-descr">born into technology and continuously motivated by new methods &amp; tools</div>
                           <div class="service-item-more"><button class="btn btn-success" data-toggle="modal" data-target="#creative"><i class="lni lni-plus"></i></button></div>
                         </div>
                       </div>
 					   <div class="col-md-6">
                         <div class="service-item">
                           <div class="service-item-title slide-title-sub">Execution</div>
-                          <div class="service-item-descr slide-descr">Speak and translate fluidly across competencies to solve business &amp; user requirements and to facilite digital transformations</div>
+                          <div class="service-item-descr slide-descr">speak and translate fluidly across diverse groups to facilite digital transformations</div>
                           <div class="service-item-more"><button class="btn btn-success" data-toggle="modal" data-target="#mgmt"><i class="lni lni-plus"></i></button></div>
                         </div>
                       </div>
 					  <div class="col-md-6">
                         <div class="service-item">
-                          <div class="service-item-title slide-title-sub">CX & Service Leadership</div>
-                          <div class="service-item-descr slide-descr">DEEP experential project and team structure toolbox. I enjoy mentoring and have years of teaching experience in design and STEM</div>
+                          <div class="service-item-title slide-title-sub">CX Leadership</div>
+                          <div class="service-item-descr slide-descr">passion for crafting high-impact, customer-first solutions</div>
                           <div class="service-item-more"><button class="btn btn-success" data-toggle="modal" data-target="#marketing"><i class="lni lni-plus"></i></button></div>
                         </div>
 
                       </div>
                      
-                     
-                   <div class="col-md-6">
-                        <div class="service-item">
-                          <img src="img/delogo3d.png"/></div> 
+                  <div class="col-md-6"> 
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 2px;">
+  <div style="display: flex; align-items: center; gap: 2px;">
+    <img src="img/podcast.jpg" style="width: 26px; border: 2px solid black;" />
+    <audio controls preload="auto">
+      <source src="img/whoismjm.mp3" type="audio/mpeg">
+      Hmm. Sorry, no audio for you.
+    </audio>
+  </div>
+  <div style="display: flex; gap: 2px;">
+    <video autoplay loop playsinline muted style="width: 225px;">
+      <source src="img/design_evolution_ani.mp4" type="video/mp4">
+    </video>
+  </div>
+</div>
+
+                        
+                          </div> 
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
 
-          <div class="section pp-scrollable text-white slide-dark-bg slide-personal-projects" style=" background-color:#1eff00;">
+
+          <div class="section pp-scrollable text-white slide-dark-bg slide-personal-projects" style=" background-color:#053100;">
             <div class="carousel-project-personal a-carousel-projects owl-carousel owl-theme">
 			
-			<div class="carousel-project-item" style="background-image: url(img/bg-personal-projects.png);">
-                <div class="slide-container"><video autoplay loop playsinline muted class="video" ><source src="img/Mmmusic_Player.mp4" type="video/mp4"></video>
-                  <div class="container">
-                    <div class="slide-num">3.1</div>
-                    <div class="animate-element delay5 fadeInDown">
-                      <div class="row">
-                        <div class="col-md-7">
-                          <div class="slide-title-sub slide-title-sub-md">product design</div>
-                        </div>
-                        <div class="col-md-5 text-md-right">
-                          <!-- <div class="project-date">2004-2013</div> -->
-                          <div class="slide-title-sub slide-title-sub-md mb-md-3">Lead Product Designer</div>
-                        </div>
-                      </div>
-                      <div class="row">
-                        <div class="col-md-7">
-                          <h3 class="slide-title text-black">Mmmusic Player</h3>
-                          <div class="row">
-                            <div class="col-lg-11">
-                              <div class="slide-descr slide-descr-projects"><span style="background-color: #b99e64; color: #fff;">This dynamic audio player (in beta) supplements the audio with a hyper-customizable, rich-media experience. When a user plays a song, data for artist biographies and album reviews is automatically displayed from several online sources.<br/>Additionally, artist and album images from online or local sources, song lyrics, and several other data points supplement the experience to inform and delight listeners while they enjoy their favorite tunes.</span></div>
-                            </div>
-                          </div>
-                          <br/><br/>
-							 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
-                        </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-
-			  <div class="carousel-project-item" style="background-image: url(img/ux_process.jpg);">
+						  <div class="carousel-project-item" style="background-image: url(img/ux_process.jpg);">
                 <div class="slide-container">
                   <div class="container">
-                    <div class="slide-num">3.2</div>
+                    <div class="slide-num">2.1</div>
                     <div class="animate-element delay5 fadeInDown">
                       <div class="row">
                         <div class="col-md-7">
-                          <div class="slide-title-sub slide-title-sub-md">UX Artifacts</div>
+                          <div class="slide-title-sub slide-title-sub-md">Technology changes</div>
                         </div>
                         <div class="col-md-5 text-md-right">
                           <!-- <div class="project-date">Various</div> -->
-                          <div class="slide-title-sub slide-title-sub-md mb-md-3">Lead UX</div>
+                          <div class="slide-title-sub slide-title-sub-md mb-md-3">Process endures</div>
                         </div>
                       </div>
                       <div class="row">
-                        <div class="col-md-7">
-                      <h3 class="slide-title text-black">It's the Process</h3>
+                        <div class="col-8">
+                      <h3 class="slide-title text-black" >Lead Notes<br/></h3>
                           <div class="row">
                             <div class="col-lg-8">
-                              <div class="slide-descr slide-descr-projects">Over three decades I've developed a modualar, scalable, systematic and very process-orientated approach to digital problem solving. It holistically serves the needs of the users while balancing technical limitations and essential business requirements.</div>
+                              <div class="slide-descr slide-descr-projects">I tackle digital problems and build products for many diverse clients. To do it successfully requires a modular and scalable, process-orientated approach to measureable results. Design Thinking is my North Star, and end-to-end user experience that people enjoy experiencing is my pursuit.</div>
                             </div>
                           </div>
                           <div class="slide-btn slide-btn-projects" >
-                            <button class="btn btn-success" onclick="window.location.href='../uxcv/uxcv-fullscreen-slider.html';">behind the curtain</button>
+                            <button class="btn btn-success" onclick="window.location.href='../uxcv/uxcv-fullscreen-slider.html';">view notebook</button>
                             <!-- <a href="#" class="slide-projects-more mt-2 mb-2">see all projects</a> -->
                          <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/></div>
                         </div>
@@ -296,17 +284,17 @@ I’m intellectually curious, continually applying design thinking to life’s c
                 </div>
               </div>
 			  
-
+			  
 			  
                <div class="carousel-project-item" style="background-image: url(img/bg-personal-project-5.jpg);">
 			  <div class="slide-container">
                 
                   <div class="container">
-                    <div class="slide-num">3.3</div>
+                    <div class="slide-num">2.2</div>
                     <div class="animate-element delay5 fadeInDown">
                       <div class="row">
                         <div class="col-md-7">
-                          <div class="slide-title-sub slide-title-sub-md">UX/Product deep dive</div>
+                          <div class="slide-title-sub slide-title-sub-md">UX | SaaS Product</div>
                         </div>
                         <div class="col-md-5 text-md-right">
                           <!--  <div class="project-date">2015-2017</div> -->
@@ -317,14 +305,14 @@ I’m intellectually curious, continually applying design thinking to life’s c
                         <div class="col-md-7">
                           <h3 class="slide-title text-black">Minacs</h3>
                           <div class="row">
-                            <div class="col-lg-8">
-                              <div class="slide-descr slide-descr-projects">I was responsible for building the first digital creative department in the 2nd largest marketing services company in N.A.<br/>Included in that ask was the redesign and modernization of their SaaS Product platform responsible for serving and managing dealer service marketing activities for most automotive OEMs.<br/>UX Work included hands-on strategy, architecture, OEM brand-driven design systems and prototyping.</div>
+                            <div class="col-lg-11">
+                              <div class="slide-descr slide-descr-projects">I recruited and mentored Minacs first UX/front-end competency. 18 automotive OEMs relied on our platform to manage their print & digital marketing campaigns.<br/>We modernized OEM email campaigns and relaunched the SaaS Product platform.<br/>Hands-on UX Work included strategy, architecture, principal prototyping with OEM branded design systems, libraries & UIkits.</div>
                             </div>
                           </div>
                           <div class="slide-btn slide-btn-projects">
                             <button class="btn btn-success"  onclick="window.location.href='case_study-MINACS.pdf';">view case study (PDF)</button>
                             <!-- <a href="#" class="slide-projects-more mt-2 mb-2">see all projects</a> -->
-                         <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/></div>
+                         </div><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
                         </div>
                       </div>
                     </div>
@@ -336,7 +324,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
 			  	<div class="carousel-project-item" style="background-image: url(img/bg-personal-projects.png);">
                 <div class="slide-container"><video autoplay loop playsinline muted class="video"><source src="img/thai.mp4" type="video/mp4"></video>
                   <div class="container">
-                    <div class="slide-num">3.4</div>
+                    <div class="slide-num">2.3</div>
                             <div class="animate-element delay5 fadeInDown"> <div class="row">
                         <div class="col-md-7">
                           <div class="slide-title-sub slide-title-sub-md">recent featured works</div>
@@ -352,7 +340,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
                           <h3 class="slide-title text-black">Buddhist temple virtual visit</h3>
                           <div class="row">
                             <div class="col-lg-8">	
-                              <div class="slide-descr slide-descr-projects"><span style="background-color: #b99e64; color: #fff;">This Thai-language only, Android &amp; iOS application drives social engagement of younger Buddhists with Thailand's temples and rich cultural heritage.<br/>Responsibilities included consulation, co-Creative Direction, UX prototype and UX/UI development support.</span><br/><br/><br/><br/><br/><br/><br/><br/></div></div>
+                              <div class="slide-descr slide-descr-projects"><span style="background-color: #b99e64; color: #fff;">This Thai-language only, Android &amp; iOS application drives social engagement of younger Buddhists with Thailand's temples and rich cultural heritage.<br/>Responsibilities included strategy, co-Creative Direction, UX prototype and UX/UI development support.</span><br/><br/><br/><br/><br/><br/><br/><br/></div></div>
                     </div>
                        
                        <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/></div>
@@ -367,11 +355,11 @@ I’m intellectually curious, continually applying design thinking to life’s c
 				<div class="carousel-project-item" style="background-image: url(img/bg-personal-project-3.jpg);">
                 <div class="slide-container">
                   <div class="container">
-                    <div class="slide-num">3.5</div>
+                    <div class="slide-num">2.4</div>
                     <div class="animate-element delay5 fadeInDown">
                       <div class="row">
                         <div class="col-md-7">
-                          <div class="slide-title-sub slide-title-sub-md">design deep dive</div>
+                          <div class="slide-title-sub slide-title-sub-md">design & marketing deep dive</div>
                         </div>
                         <div class="col-md-5 text-md-right">
                           <!-- <div class="project-date">2004-2013</div> -->
@@ -383,7 +371,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
                           <h3 class="slide-title text-black">Queens Museum of Art</h3>
                           <div class="row">
                             <div class="col-lg-11">
-                              <div class="slide-descr slide-descr-projects">The QMA is the principal cultural institution serving the most diverse community in the World. For nearly a decade, over the challenging birthing period of our modern technological and social media landscape, I helped them formalize <i>all of their communication and visual strategies.</i><br/><br/>The complex framework of identity and design systems nurtured and supported their diverse departments and programs, resulting in the greatest growth arc of visitors and supporters in the Museum's history.</div>
+                              <div class="slide-descr slide-descr-projects">The QMA is the principal cultural institution serving the most diverse community in the World. For nearly a decade, over the challenging birthing period of both mobile and social media, we partnered to formalize <i>all communication and visual strategies</i><br/><br/>The resulting complex framework of identity and design systems nurtured and supported their diverse departments and programs, resulting in the greatest growth arc of visitors and supporters in the Museum's history.</div>
                             </div>
                           </div><button class="btn btn-success"  onclick="window.location.href='../qma/qma-fullscreen-slider.html';">view slideshow</button>
                           <br/><br/>
@@ -455,10 +443,42 @@ I’m intellectually curious, continually applying design thinking to life’s c
                       </div>
                     </div> -->
 			  
-              <div class="carousel-project-item" style="background-image: url(img/bg-personal-project-4.jpg);">
+			  		<div class="carousel-project-item" style="background-image: url(img/bg-personal-projects.png);">
+               <div class="slide-container" style="width: 100%; height: 100%; overflow: hidden;"><img src="img/mmm.gif" alt="Music Player Animation" class="video" style="clip-path: inset(6% 0% 1% 0%); object-fit: cover;">
+                  <div class="container">
+                    <div class="slide-num">2.5</div>
+                    <div class="animate-element delay5 fadeInDown">
+                      <div class="row">
+                        <div class="col-md-7">
+                          <div class="slide-title-sub slide-title-sub-md">In progress: product design</div>
+                        </div>
+                        <div class="col-md-5 text-md-right">
+                         <div class="project-date">2004-2013</div> 
+                          <div class="slide-title-sub slide-title-sub-md mb-md-3">Lead Product Designer &<br/>JS/CSS/HTML coding</div>
+                        </div>
+                      </div>
+                      <div class="row">
+                        <div class="col-md-7">
+                          <h3 class="slide-title text-black">Mmmusic Player</h3>
+                          <div class="row">
+                            <div class="col-lg-11">
+                              <div class="slide-descr slide-descr-projects"><span style="background-color: #b99e64; color: #fff; line-height: 1.7rem;">This dynamic audio player <em>(in beta)</em>  supplements the music with a hyper-customizable, rich-media experience.<br/>Artist biographies, album reviews, lyrics, images and much more are delivered with the music. Data analytics and visualization provides unique insights to users' tastes and collections. User interaction with the music is enriched by UI vibes like cover kaleidoscope <button class="btn btn-success" style="zoom:.7;  transform: translateY(-1px); " onclick="window.open('nowplaying/index.html', 'nowplaying', 'toolbar=no,location=no,status=no,menubar=no,titlebar=no;scrollbars=no,resizable=no,width=630,height=182'); return false;">↗️</button>
+  album browser <button class="btn btn-success" style="zoom:.7;  transform: translateY(-2px); " onclick="window.open('coverflow/index.html', 'nowplaying', 'toolbar=no,location=no,status=no,menubar=no,titlebar=no;scrollbars=no,resizable=no,width=1000,height=400'); return false;">↗️</button> and cycler (with my Top 50 Albums of 2024!)<button class="btn btn-success"  style="zoom:.7;  transform: translateY(-2px); " onclick="window.open('carousel/index.html', 'nowplaying', 'toolbar=no,location=no,status=no,menubar=no,titlebar=no;scrollbars=no,resizable=no,width=850,height=400'); return false;">↗️ </button></span></div>
+                            </div>
+                          </div>
+                          <br/><br/>
+							 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+                        </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+				
+              <div class="carousel-project-item" style="background-image: url(img/bg-personal-project-40.jpg);">
                 <div class="slide-container">
                   <div class="container">
-                    <div class="slide-num">3.6</div>
+                    <div class="slide-num">2.6</div>
                     <div class="animate-element delay5 fadeInDown">
                       <div class="row">
                         <div class="col-md-7">
@@ -466,36 +486,37 @@ I’m intellectually curious, continually applying design thinking to life’s c
                         </div>
                         <div class="col-md-5 text-md-right">
                           <!--  <div class="project-date">Various Dates</div> -->
-                          <div class="slide-title-sub slide-title-sub-md mb-md-3">Creative Lead</div>
+                          <div class="slide-title-sub slide-title-sub-md mb-md-3">Lead</div>
                         </div>
                       </div>
                       <div class="row">
-                      <div class="col-md-auto">
-                          <h3 class="slide-title text-black">Creative Universe<br/>Origin Stories</h3>
-                </div>
+                   <!--   <div class="col-md-auto">
+                          <h3 class="slide-title text-black">Origin Stories</h3>
+                </div> -->
                       </div>
-					<div class="row">
+					<div class="row" >
                       <div class="col-md-auto">
-						  <div class="slide-descr ">I was significantly responsible for the creative strategies launching these sites and supplementary brand work.<br/>As of 2024, all still feature specific branding, UX &amp; design elements of my work.<br/><a href="#Contact"><i><b>Please inquire for additional details regarding all project work.</b></i></a><br/><br/></div>
+						  <div class="slide-descr ">As of 2025, Design Evolution digital strategies, brand identities, design systems and artefacts, still endure.<br/><a href="#Contact"><i><b>Reach out for more  details regarding project work.</b></i></a><br/><br/></div>
                             </div></div>
-<div class="row">
+
+				<div class="row" style="padding-left: 80px;">
                    
                         <div class="col-md-2">
                         <div class="service-item">
-                          <div class="service-item-descr slide-descr"><b>Mastercard International</b><br/>Established original CID/UX/UI</div>
+                          <div class="service-item-descr slide-descr"><b>Mastercard International</b><br/>Established digital CID/UX/UI</div>
                           <div class="service-item-more"><button class="btn btn-sm btn-circle btn-success" data-toggle="modal" data-target="#mastercard"><i class="lni lni-plus"></i></button>&nbsp;&nbsp;<button class="btn btn-success"  onclick="window.location.href='https://www.mastercard.com/global/en.html';"><i class="lni lni-arrow-right-circle"></i></button></div>
                         </div>
                       </div>
 					  <div class="col-md-2">
 					  <div class="service-item">
-                          <div class="service-item-descr slide-descr"><b>Octagon Sports Marketing</b><br/>CI/CD/UX digital design system</div>
+                          <div class="service-item-descr slide-descr"><b>Octagon Sports Marketing</b><br/>Established CI/CD/UX design system</div>
                           <div class="service-item-more"><button class="btn btn-sm btn-circle btn-success" data-toggle="modal" data-target="#octagon"><i class="lni lni-plus"></i></button>&nbsp;&nbsp;<button class="btn btn-success"  onclick="window.location.href='https://www.octagon.com/germany';"><i class="lni lni-arrow-right-circle"></i></button></div>
                         </div>
                       </div>
                       
                       <div class="col-md-2">
                         <div class="service-item">
-                          <div class="service-item-descr slide-descr"><b>Sony Center Berlin</b><br/>VFX Marketing, CI &amp; UX/UI</div>
+                          <div class="service-item-descr slide-descr"><b>Sony Center Berlin</b><br/>VFX Marketing &amp; CX</div>
                           <div class="service-item-more"><button class="btn btn-sm btn-circle btn-success" data-toggle="modal" data-target="#sony"><i class="lni lni-plus"></i></button>&nbsp;&nbsp;<button class="btn btn-success"  onclick="window.location.href='https://www.sonycenter.de/en';"><i class="lni lni-arrow-right-circle"></i></button></div>
                         </div>
                       </div>
@@ -507,13 +528,13 @@ I’m intellectually curious, continually applying design thinking to life’s c
                       </div> 
 					    <div class="col-md-2">
                         <div class="service-item">
-                          <div class="service-item-descr slide-descr"><b>Universal Music Germany</b><br/>A&R digital promotions</div>
+                          <div class="service-item-descr slide-descr"><b>Universal Music Germany</b><br/>Data Analytics</div>
 							<div class="service-item-more"><button class="btn btn-sm btn-circle btn-success" data-toggle="modal" data-target="#universal"><i class="lni lni-plus"></i></button>&nbsp;&nbsp;<button class="btn btn-success"  onclick="window.location.href='https://www.universal-music.de/';"><i class="lni lni-arrow-right-circle"></i></button></div>
                         </div>
                       </div>
 					  </div>
 
-     <div class="row">
+     <div class="row"  style="padding-left: 80px;">
                      <div class="col-md-2">
                         <div class="service-item">
                           <div class="service-item-descr slide-descr"><b>BCBSM & UAW</b><br/>CD/CI/UX, Front-end dev</div>
@@ -529,7 +550,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
                    
                       <div class="col-md-2">
                         <div class="service-item">
-                          <div class="service-item-descr slide-descr"><b>Banco Popular</b><br/>CD/UX/UI</div>
+                          <div class="service-item-descr slide-descr"><b>Banco Popular</b><br/>CD/UX</div>
                           <div class="service-item-more"><button class="btn btn-sm btn-circle btn-success" data-toggle="modal" data-target="#bp"><i class="lni lni-plus"></i></button>&nbsp;&nbsp;<button class="btn btn-success"  onclick="window.location.href='https://www.popularbank.com/';"><i class="lni lni-arrow-right-circle"></i></button></div>
                         </div>
                       </div>
@@ -541,23 +562,23 @@ I’m intellectually curious, continually applying design thinking to life’s c
                       </div>
 					  <div class="col-md-2">
                         <div class="service-item">
-                          <div class="service-item-descr slide-descr"><b>German Railway</b><br/>UX Research</div>
+                          <div class="service-item-descr slide-descr"><b>German Railway</b><br/>UX Research/UI</div>
                           <div class="service-item-more"><button class="btn btn-sm btn-circle btn-success" data-toggle="modal" data-target="#dbahn"><i class="lni lni-plus"></i></button>&nbsp;&nbsp;<button class="btn btn-success"  onclick="window.location.href='https://www.deutschebahn.com/en';"><i class="lni lni-arrow-right-circle"></i></button></div>
                       </div> 
 					  
                   </div>
                      <br/></div>
-                    </div><br/><br/><br/><br/>
+                    </div><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
                   </div>
 				 
 				</div>  
             </div>
 			
 			
-		    <div class="carousel-project-item" style="background-image: url(img/bg-personal-projects.png);">
+		 <!--   <div class="carousel-project-item" style="background-image: url(img/bg-personal-projects.png);">
                 <div class="slide-container"> <video autoplay loop playsinline muted class="video"><source src="img/Ion.mp4" type="video/mp4"></video>
                   <div class="container">
-                    <div class="slide-num">3.7</div>
+                    <div class="slide-num">2.7</div>
                     <div class="animate-element delay5 fadeInDown">
                       <div class="row">
                         <div class="col-md-7">
@@ -565,7 +586,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
                         </div>
                         <div class="col-md-5 text-md-right">
                       
-                          <div class="slide-title-sub slide-title-sub-md mb-md-3">Programming,&nbsp;Asset&nbsp;Production, Easter Bunny</div>
+                          <div class="slide-title-sub slide-title-sub-md mb-md-3">Coding,&nbsp;Asset&nbsp;Production, Easter Bunny</div>
                         </div>
                       </div>
                       <div class="row">
@@ -573,7 +594,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
                           <h3 class="slide-title text-black">Ion Software</h3>
                           <div class="row">
                             <div class="col-lg-8">
-                              <div class="slide-descr slide-descr-projects"><span style="background-color: #b99e64; color: #fff;">As early days go, SF Bay area before the dawn of www, was epic and unstoppable; as were my PS & Director Lingo skills. We were both awash with projects, several even with budgets. I divided my time ~50% commercial vs non-comm work. Ion did not feel commercial.<br/>Yes, I did get to meet both of them at the time.</span></div>
+                              <div class="slide-descr slide-descr-projects"><span style="background-color: #b99e64; color: #fff;"><span style="filter: invert(1); font-family: 'DM Sans';"><b>David Bowie Jump/Peter Gabriel Xplora</b></span><br/><i>(Yes, I did get to meet both of them at the time.)</i><br/><br/>As early days go, SF Bay area before the dawn of WWW was epic and unstoppable; as were my Photoshop & Macromedia Director skills.<br/>We were both awash with projects, several even with budgets. I divided my time ~50% commercial vs non-comm work. Ion did not feel commercial.<br/></span></div>
                           </div>
 						  </div>
                        
@@ -584,7 +605,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
                     </div>
                   </div>
                 </div>
-              </div>  
+              </div>  -->
 			  
 			  
 			  
@@ -596,7 +617,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
             <div class="slide-container">
               <div class="slide-bg"></div>
               <div class="container">
-                <div class="slide-num">4</div>
+                <div class="slide-num">3</div>
                 <div class="row">
                   <div class="col-lg-5">
                     <h3 class="slide-title-info mr-lg-5 pr-lg-3 animate-element delay5 fadeInDown" style="margin-bottom: 25px;">I've been fortunate to work with some amazing people and organizations... and I have <i>learned from them all...</i></h3>
@@ -612,7 +633,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
                       <div class="client-item media">
                         <div class="client-icon"><i class="icon-project"></i></div>
                         <div class="media-body">
-                          <div class="client-item-title">est. 380</div>
+                          <div class="client-item-title">est. 415</div>
                           <div class="client-item-descr slide-descr">Completed projects within 13 countries</div>
                         </div>
                       </div>
@@ -620,7 +641,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
                         <div class="client-icon"><i class="icon-worldwide"></i></div>
                         <div class="media-body">
                           <div class="client-item-title">11</div>
-                          <div class="client-item-descr slide-descr">Fluent in defunct programming &amp; scripting languages (and fluent in many more still with us)</div>
+                          <div class="client-item-descr slide-descr">Fluent in defunct programming &amp; scripting languages (and fluent in many others still with us)</div>
                         </div>
                       </div>
                     </div>
@@ -649,11 +670,11 @@ I’m intellectually curious, continually applying design thinking to life’s c
                 <div class="slide-photo circle-golden slide-testimonials-circle3 animate-element delay5 fadeInUp"></div>
               </div>
               <div class="container">
-                <div class="slide-num">5</div>
+                <div class="slide-num">4</div>
                 <div class="row">
                   <div class="col-md-5 col-sm-10 mb-4">
-                    <h3 class="slide-title-info mr-lg-5 pr-lg-3 animate-element delay5 fadeInDown">...and happily the feeling has often been reciprocated.<br/><br/><br/></h3><div class="client-list animate-element delay5 fadeInUp">
-                      <div class="clients-title title-mini">mountaineering<br/><br/></div>
+                    <h3 class="slide-title-info mr-lg-5 pr-lg-3 animate-element delay5 fadeInDown">...and happily the feeling has often been reciprocated.<br/><br/></h3><div class="client-list animate-element delay5 fadeInUp">
+                      <!-- <div class="clients-title title-mini">mountaineering<br/><br/></div> -->
 					  <div class="client-item media">
                         <div class="client-icon"><i class="icon-ice"></i></div>
                         <div class="media-body">
@@ -661,13 +682,14 @@ I’m intellectually curious, continually applying design thinking to life’s c
 						  
                           <div class="client-item-descr slide-descr"><ul style="margin-left: -1rem;"><li>Usability and accessibility have always driven me, but <a href="https://www.nngroup.com/articles/childrens-websites-usability-issues/" target="_blank" class="text-primary text-underline">now it's personal</a></li><li>I enjoy mentoring, working with others and <a href="https://thedigitalprojectmanager.com/tools/best-collaboration-tools/" target="_blank" class="text-primary text-underline">collaboration tools</a></li><li>Teamwork honed over 15+ years of <a href="img/iwdmike.jpg" target="_blank" class="text-primary text-underline">A+ league ice hockey</a> <i>(thanks Mom! &amp; <a href="http://redwings.nhl.com/" target="_blank" class="text-primary text-underline">Go Wings!</a></i>)</li><li>I love to <a href="https://www.google.com/maps/d/viewer?mid=1u2PXljCDCtfNFd0jVrA1FL64IHHk1SQ5&ll=-12.632344308552348%2C-69.08341357460938&z=9" target="_blank" class="text-primary text-underline">travel and volunteer</a></li><li>I also <a href="https://www.last.fm/user/mjm716" target="_blank" class="text-primary text-underline">really love music</a></li></ul>
                         </div>
+						
                       </div>
-                   </div> </div>
+                   </div> <div class="slide-title-sub slide-title-sub-sm" style="color: rgb(185, 158, 100); margin-bottom: 0;">YEARS of EXPERIENCE</div><span style="font-size: .85rem;"><i>Were you online c.2003?</i> d.E. was promoting its first decade.<br/><button class="btn btn-success"  style="font-size: 1rem;" onclick="window.location.href='2003/index.html';">Flashback!</button></span></div>
                   </div>
                   <div class="col-md-1 col-xl-2 d-none d-lg-block">
                   </div>
                   <div class="col-xl-5 col-lg-6 col-md-7">
-                    <div class="carousel-testimonial a-carousel-testimonial owl-carousel owl-theme animate-element delay5 fadeInDown">
+                    <div class="carousel-testimonial a-carousel-testimonial owl-carousel owl-theme animate-element delay5 fadeInDown" >
 					<div class="testimonials-item">
 				
                         <div class="testimonials-item-avatar-container">
@@ -742,7 +764,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
                 <div class="slide-photo circle-brown slide-contacts-circle2 transformRight"></div>
               </div>
               <div class="container">
-                <div class="slide-num">6</div>
+                <div class="slide-num">5</div>
                 <div class="row">
                   <div class="col-lg-7 mb-5 mb-lg-0">
                     <div class="contact-personal-card">
@@ -757,10 +779,12 @@ I’m intellectually curious, continually applying design thinking to life’s c
 
                       <div class="contact-personal-card-detail animate-element delay7 fadeInUp">
                         <div class="row">
-                          <div class="col-xl-7 col-lg-10">
+                          <div class="col-xl-5 col-lg-10">
                             <div class="title-mini">contact info</div>
-                            <div class="slide-title-sub">remotely near you</div>
-                            <div class="slide-title-sub"><a href="tel:+13139851927" class="phone-link">+1 (313) 985-1927</a></div>
+							</div>
+							<div class="col-lg-5 animate-element delay7 fadeInUp">
+                            <div class="slide-title-sub" style="white-space: nowrap;">remotely near you</div>
+                            <div class="slide-title-sub" style="white-space: nowrap;"><a href="tel:+13139851927" class="phone-link">+1 (313) 985-1927</a></div>
                             <div><button class="btn btn-success"  onclick="window.location.href='mailto:mjmdej@gmail.com';">mjmdej@gmail.com</button></div>
                           </div>
                         </div>
@@ -768,8 +792,8 @@ I’m intellectually curious, continually applying design thinking to life’s c
                     </div>
                   </div>
                   <div class="col-lg-5 animate-element delay7 fadeInUp">
-                    <div class="slide-title-info">What's next?<br/><span class="text-primary">It's easy.</span></div>
-                    <form class="contact-personal-form a-ajax-form" action="mailto:mjmdej@gmail.com" method="get" enctype="text/plain">
+                    <div class="slide-title-info">What's next?<br/><span class="text-primary">It's easy.</span></div><div style="visibility:hidden;">
+                    <form class="contact-personal-form a-ajax-form" action="mailto:mjmdej@gmail.com" method="get" enctype="text/plain" >
                       <div class="form-group form-group-material a-form-group">
                         <label class="label">Name</label>
                         <input type="text" class="form-control" name="name" id="name" required />
@@ -806,6 +830,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
                       </div>
 
                     </form>
+					</div>
                   </div>
 				  
                 </div>
@@ -825,7 +850,7 @@ I’m intellectually curious, continually applying design thinking to life’s c
         </ul>
 
         <div class="copyright copyright-fixed d-none d-md-block">
-          &copy; MJM 2024<br /> All Rights Reserved
+          &copy; MJM 2025<br /> All Rights Reserved
         </div>
       </footer>
     </div>
@@ -844,8 +869,13 @@ I’m intellectually curious, continually applying design thinking to life’s c
           <div class="modal-body">
             <p class="slide-descr">
 			<ul class="slide-descr">
-			I have provided end-to-end services (research, strategy, design, prototyping, testing, and analysis) across diverse projects and scales. For more than 15 years, my design approach has been Responsive and Fluid-first UI across platforms and devices.<br/>Visual and functional UX design system superhero: I've developed over 50 client design systems, libraries, and style guides complemented by a deep understanding of front-end, CMS and database services.<br/>My proficiencies extend to rapid prototyping, wireframing, architecture and data analysis.<br/><br/>
- <li style="list-style:square;">Fun Fact: In 1989-90 I was a user tester for Adobe PS 1.0b!</li>
+			I transform creativity into seamless digital experiences
+<br/><br/>
+<li style="list-style:square;"><b>Digital Brand Strategy:</b> I partnered and mentored with MetaDesign, the leading European Brand Agency since 1979, and apply a similarly thorough and Global approach to align branding initiatives with business goals</li>
+			  <li style="list-style:square;"><b>Data-Driven Creative:</b> I use analytics, A/B testing, and user research to refine modular and scalable iterative strategies to deliver results</li>
+			  <li style="list-style:square;"><b>Systematic Engineering:</b> Involved with over 50 Enterprise-level Design Systems, UIkits & libraries, complemented by a deep understanding of front-end, CMS and database services</li>
+			  <li style="list-style:square;"><b>Responsive/Fluid-first:</b> For over 15 years, I've emphasized device independent techniques from research to launch, for flawless UI across platforms</li>
+ <li style="list-style:square;">Fun Fact: In 1989-90 I was a contributing beta tester for Adobe PS 1.0!</li>
 </ul>
 </p>
          
@@ -866,16 +896,14 @@ I’m intellectually curious, continually applying design thinking to life’s c
           <div class="modal-body">
             <p class="slide-descr">
 			<ul class="slide-descr">
-			I'm passionate about creating solutions that reduce noise to signal and positively empower users. <br/><br/>
+			I have a passion for crafting high-impact, customer-first solutions that create meaning, cut through complexity, and empower teams to drive lasting success<br/><br/>
 
-  <li style="list-style:square;">Hands-on customer acquisition, development, engagement &amp; maintenance</li>
-  <li style="list-style:square;">Revenue stream development; service upsell and strategic cross-selling</li>
-  <li style="list-style:square;">Guide 'key decision maker' relationship across project life-cycle</li>
-  <li style="list-style:square;">Cross-competency Creative/UX/Front-end team leadership (3-40 members)</li>
- <li style="list-style:square;">Certified Teacher, design advocate and mentor</li>
-  <li style="list-style:square;">Customer empath via research and internal multi-channel presentation</li> 
-   <li style="list-style:square;">Quantitative and Qualitative Strategies, Personas, User/Experience Mapping</li>  
-    <li style="list-style:square;">User advocate in leadership decision-making settings</li>
+  <li style="list-style:square;"><b>Customer Retention:</b> Lead customer acquisition, engagement, and retention strategies to foster loyalty</li>
+  <li style="list-style:square;"><b>Revenue Growth:</b> Drove revenue through targeted service upsells and cross-selling initiatives</li>
+  <li style="list-style:square;"><b>Executive Guidance:</b> Guided executive decision-makers throughout the project lifecycle to align with business goals</li>
+  <li style="list-style:square;"><b>Team Leadership:</b> Mentored and lead cross-functional teams (Creative, UX, and Front-End/3-40 members) across end-to-end lifecycle solutions</li>
+  <li style="list-style:square;"><b>Customer Advocacy:</b> UX research expert for customer empathy and to inform strategy and execution</li> 
+ <li style="list-style:square;">Fun Fact: 3 Certifications and 5+ years applied Teaching of Design, STEM & EFL for 6yo to adult</li>
 
 
  </p>
@@ -897,14 +925,13 @@ I’m intellectually curious, continually applying design thinking to life’s c
           <div class="modal-body">
             <p class="slide-descr">
 			<ul class="slide-descr">
-A lifelong learner who can decipher the technical value from the promise.<br/>I’m always mapping a Design Thinking Venn diagram of user needs, business requirements and technical possibilities.<br/><br/>
- <li style="list-style:square;">Business strategy research, positioning &amp; messaging</li>
-  <li style="list-style:square;">Iterative &amp; multivariate (A/B) problem solving &amp; reporting</li>
- <li style="list-style:square;">User Quant/Qual. research (diverse survey, interview, protocol methodologies)</li>
- <li style="list-style:square;">White Papers, RFPs, Diverse Project deliverables and documentation</li>
-     <li style="list-style:square;">DesignOps: internal operational planning &amp; best practice formalization</li>
-   <li style="list-style:square;">PM methodologies Agile, Design scrum, Waterfall, RUP, +</li>
-  <li style="list-style:square;">Process development, change management leadership and HR duties</li>
+My approach centers around a rigorous and iterative Design Thinking process: deeply understanding user needs, business objectives, and technical realities<br/><br/>
+ <li style="list-style:square;"><b>Strategic Research & Discovery:</b> I leverage user research, business strategy, positioning and messaging to gain a better understanding of the project</li>
+  <li style="list-style:square;"><b>Iterative Development:</b> I use iterative & multivariate (A/B) problem solving & reporting to reinforce the best solutions</li>
+ <li style="list-style:square;"><b>Writing & DesignOps:</b> From producing RFPs, SOWs to deliverable artifacts, as well as providing proper internal operational planning & best practice formalization</li>
+ <li style="list-style:square;"><b>Project & Team Management:</b> I have expertise in various PM methodologies to manage projects, process development, change management and HR duties</li>
+  <li style="list-style:square;">Fun Fact: I built new departments from scratch (hiring/process/Ops) within F500 Enterprises, TWICE!</li>
+
 
 
 </ul></p>
@@ -1161,15 +1188,15 @@ A lifelong learner who can decipher the technical value from the promise.<br/>I�
 	
 
 			  
-       
-	
-    <script src="js/jquery-1.12.4.min.js"></script>
-    <script>window.jQuery || document.write('<script src="js/jquery.min.js"><\/script>')</script>
-    <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/jquery.pagepiling.min.js"></script>
-    <script src="js/jquery.fancybox.min.js"></script>
-    <script src="js/jquery.validate.min.js"></script>
-    <script src="js/script.js"></script>
+<!-- jQuery 3.7 (still needed by pagePiling / Owl / Validate / Fancybox) -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+<!-- or keep local: js/jquery.min.js after you replace the 1.12.4 file -->
+
+<script src="js/bootstrap.bundle.min.js" defer></script>
+<script src="js/owl.carousel.min.js" defer></script>
+<script src="js/jquery.pagepiling.min.js" defer></script>
+<script src="js/jquery.fancybox.min.js" defer></script>
+<script src="js/jquery.validate.min.js" defer></script>
+<script src="js/script.js" defer></script>
   </body>
 </html>
